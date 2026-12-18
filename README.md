@@ -8,9 +8,14 @@
 
 Офлайн-справочник грузовых характеристик кранов и инструмент предварительной проверки подъёма. Интерактивная схема пересчитывает вылет, высоту и допустимую массу; в приложении есть подбор крана по задаче и лист подъёма в PDF.
 
-**[Сайт приложения](https://thedecold.github.io/)** · **[Скачать в RuStore](https://www.rustore.ru/catalog/app/ru.cranechart.app)** · **[Политика конфиденциальности](https://thedecold.github.io/privacy.html)**
+**[Сайт приложения](https://thedecold.github.io/)** · **[Скачать в RuStore](https://www.rustore.ru/catalog/app/ru.cranechart.app)** · **[Группа ВКонтакте](https://vk.com/club243363824)**
 
-<a href="https://thedecold.github.io/"><img src="screens/shot-1.png" width="24%" alt="Интерактивная стрела XCMG QY25K5-1"></a><a href="https://thedecold.github.io/"><img src="screens/shot-2.png" width="24%" alt="Телескопирование LICCON"></a><a href="https://thedecold.github.io/"><img src="screens/shot-7.png" width="24%" alt="Подбор крана по задаче"></a><a href="https://thedecold.github.io/"><img src="screens/shot-8.png" width="24%" alt="Проверка подъёма и PDF"></a>
+[Политика конфиденциальности](https://thedecold.github.io/privacy.html)
+
+<a href="https://thedecold.github.io/"><img src="screens/shot-1.png" width="24%" alt="Интерактивная стрела XCMG QY25K5-1"></a>
+<a href="https://thedecold.github.io/"><img src="screens/shot-2.png" width="24%" alt="Телескопирование LICCON"></a>
+<a href="https://thedecold.github.io/"><img src="screens/shot-7.png" width="24%" alt="Подбор крана по задаче"></a>
+<a href="https://thedecold.github.io/"><img src="screens/shot-8.png" width="24%" alt="Проверка подъёма и PDF"></a>
 
 ### Принципы проекта
 
